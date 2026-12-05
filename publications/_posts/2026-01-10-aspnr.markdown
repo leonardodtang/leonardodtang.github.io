@@ -1,12 +1,12 @@
 ---
 title:  "Glymphatic dysfunction in pediatric-onset multiple sclerosis and anti-myelin oligodendrocyte glycoprotein antibody associated disorder [Scientific Poster]"
-date:   2025-12-02 09:26:00 +00:00
+date:   2026-01-16 09:26:00 +00:00
 image: /publications/images/aspnr2026.jpg
 image_onhover: /publications/images/aspnr2026.jpg
 author: "Austin Wheeler, <strong>Leonardo Tang</strong>, Quanquan Gu, Yuri Shishido, Hui Mao, Grace Gombolay, Adam Ezra Goldman-Yassen"
 authors: "Austin Wheeler, <strong>Leonardo Tang</strong>, Quanquan Gu, Yuri Shishido, Hui Mao, Grace Gombolay, Adam Ezra Goldman-Yassen"
-venue: "8th Annual American Society of Pediatric Neurology Scientific Meeting (ASPNR 2026, Upcoming)"
+venue: "8th Annual American Society of Pediatric Neuroradiology Scientific Meeting (ASPNR 2026)"
 links:
-  soon: https://www.aspnr.org
+  meeting: https://aspnr.org/meetings/aspnr-annual-meeting/aspnr2026-1/
 ---
-Anti-myelin oligodendrocyte glycoprotein (MOG) associated disorder (MOGAD) is a neuroinflammatory disease that can mimic other demyelinating diseases, such as multiple sclerosis (MS). Dysfunction of the glymphatic system, a lymph-like system for the brain, may contribute to neuroinflammation. Diffusion tensor imaging (DTI) along the perivascular space (DTI-ALPS) can be used to evaluate glymphatic dysfunction. and has been used to assess glymphatic dysfunction in adults with MOGAD and in pediatric MS, but not in pediatric MOGAD. Here we measure glymphatic dysfunction using DTI-ALPS in children with MS and MOGAD. A prospective, cross-sectional study was conducted involving pediatric patients diagnosed with pediatric-onset MS (POMS) or MOGAD, as well as control patients obtaining brain imaging without a diagnosed neurologic disorder
+Anti-myelin oligodendrocyte glycoprotein (MOG) associated disorder (MOGAD) is a neuroinflammatory disease that can mimic other demyelinating diseases, such as multiple sclerosis (MS). Dysfunction of the glymphatic system, a lymph-like system for the brain, may contribute to neuroinflammation. Diffusion tensor imaging (DTI) along the perivascular space (DTI-ALPS) can be used to evaluate glymphatic dysfunction and has been used to assess glymphatic dysfunction in adults with MOGAD and in pediatric MS, but not in pediatric MOGAD. Here we measure glymphatic dysfunction using DTI-ALPS in children with MS and MOGAD. A prospective, cross-sectional study was conducted involving pediatric patients diagnosed with pediatric-onset MS (POMS) or MOGAD, as well as control patients obtaining brain imaging without a diagnosed neurologic disorder.

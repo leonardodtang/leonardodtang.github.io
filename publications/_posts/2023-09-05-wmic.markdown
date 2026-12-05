@@ -1,10 +1,10 @@
 ---
-title:  "Improving glioblastoma segmentation with deep learning and hemodynamic Information from dynamic susceptibility contrast-enhanced MRI [Poster Session]"
+title:  "Improving glioblastoma segmentation with deep learning and hemodynamic information from dynamic susceptibility contrast-enhanced MRI [Poster Session]"
 date:   2023-09-05 09:26:00 +00:00
 image: /publications/images/wmic2023.jpg
 image_onhover: /publications/images/wmic2023.jpg
-author: "Leonardo Tang, Farid Hajibonabi, Kartik M. Reddy, Quanquan Gu, Hui Mao"
-authors: "<strong>Leonardo Tang</strong>, Farid Hajibonabi, Kartik M. Reddy, Quanquan Gu, Hui Mao"
+author: "Leonardo Tang, Tianhe Wu, Hui Mao"
+authors: "<strong>Leonardo Tang</strong>, Tianhe Wu, Hui Mao"
 venue: "2023 World Molecular Imaging Conference (WMIC)"
 links:
   abstract: https://www.xcdsystem.com/wmis/program/K0ssSya/index.cfm?pgid=2836&sid=26427&abid=101798

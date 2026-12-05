@@ -1,0 +1,12 @@
+---
+title:  "Investigating the prognostic value of hemodynamic features and heterogeneity derived from dynamic susceptibility contrast-enhanced perfusion MRI for prediction of glioblastoma patient survival using deep learning [Oral Presentation]"
+date:   2026-11-04 09:26:00 +00:00
+image: /publications/images/cmr2026.jpg
+image_onhover: /publications/images/cmr2026.jpg
+author: "Leonardo Tang, Quanquan Gu, Tianhe Wu, Adam Ezra Goldman-Yassen, Hui Mao"
+authors: "<strong>Leonardo Tang</strong>, Quanquan Gu, Tianhe Wu, Adam Ezra Goldman-Yassen, Hui Mao"
+venue: "Contrast Media Research 2026 Symposium (CMR)"
+links:
+  abstract: https://www.xcdsystem.com/wmis/program/13fpANB/index.cfm?pgid=3346&sid=32422&abid=127077
+---
+Hemodynamic information and features of glioblastoma (GBM) can be extracted from the time-dependent contrast enhancement patterns and time course data of dynamic susceptibility contrast perfusion-weighted imaging (DSC-PWI) using our deep learning model, the Hierarchical Density-Based Network (HDBNet). Integrating these hemodynamic features improves the robustness of GBM survival prediction, particularly for imbalanced datasets, and combining them with clinical profiles enhances prognostic precision and predictive modeling of GBM patient survival.

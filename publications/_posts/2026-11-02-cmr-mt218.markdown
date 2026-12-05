@@ -1,0 +1,12 @@
+---
+title:  "Initial clinical trial experience with MT218, an EDB-FN targeted MRI contrast agent for detection of high-risk prostate cancer [Oral Presentation]"
+date:   2026-11-02 09:26:00 +00:00
+image: /publications/images/cmr2026.jpg
+image_onhover: /publications/images/cmr2026.jpg
+author: "Leonardo Tang, Shranav Jha, Krishna Chaudhary, Michael Moulton, David Schuster, Songqi Gao, Michael Tweedle, Zheng-Rong Lu, Hui Mao"
+authors: "<strong>Leonardo Tang</strong>, Shranav Jha, Krishna Chaudhary, Michael Moulton, David Schuster, Songqi Gao, Michael Tweedle, Zheng-Rong Lu, Hui Mao"
+venue: "Contrast Media Research 2026 Symposium (CMR)"
+links:
+  abstract: https://www.xcdsystem.com/wmis/program/13fpANB/index.cfm?pgid=3346&sid=32388&abid=127497
+---
+In this first-in-patient Phase 1b trial, MT218, a gadolinium-based MRI contrast agent targeting extradomain-B fibronectin (EDB-FN), had no adverse effect in the current cohort of prostate cancer patients while producing measurable, dose-responsive T1 contrast enhancement in different regions of the prostate at low dosages. Compared to gadobenate used in standard care, MT218 showed a lower level of non-specific background enhancement, and in cases with detectable EDB-FN expression, MT218-enhanced lesions also showed a high level of prostate-specific membrane antigen (PSMA) uptake in PET imaging.

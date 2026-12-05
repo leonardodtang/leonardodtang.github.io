@@ -1,0 +1,10 @@
+---
+title:  "Phase 1b clinical trial of MT218, an EDB-FN targeted MRI contrast agent for detection of high-risk prostate cancer [Oral Presentation, Cutting Edge Research]"
+date:   2026-12-01 09:26:00 +00:00
+image: /publications/images/rsna2026.png
+image_onhover: /publications/images/rsna2026.png
+author: "Hui Mao, David M. Schuster, Leonardo Tang, Shranav Jha, Krishna Kumar Chaudhary, Songqi Gao, Michael F. Tweedle, Zheng-Rong Lu"
+authors: "Hui Mao, David M. Schuster, <strong>Leonardo Tang</strong>, Shranav Jha, Krishna Kumar Chaudhary, Songqi Gao, Michael F. Tweedle, Zheng-Rong Lu"
+venue: "2026 Radiological Society of North America Annual Meeting (RSNA)"
+---
+This presentation reported on the first-in-patient Phase 1b clinical trial of MT218, a gadolinium-based MRI contrast agent that targets extradomain-B fibronectin (EDB-FN), a protein overexpressed in the extracellular matrix of aggressive tumors, for the detection of high-risk prostate cancer.
